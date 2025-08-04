@@ -1,0 +1,20 @@
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+}
+
+.badge-ativo {
+  background-color: #10b981;
+}
+
+.badge-pendente {
+  background-color: #f59e0b;
+}
+
+.badge-inativo {
+  background-color: #ef4444;
+}
